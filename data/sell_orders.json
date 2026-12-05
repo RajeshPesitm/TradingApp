@@ -5,10 +5,10 @@
     "type": "SELL",
     "variantId": "VAR001",
     "quantity": 20,
-    "remaining": 19,
+    "remaining": 0,
     "price": 120,
     "description": "Fresh mango stock",
-    "status": "PARTIALLY_FILLED",
+    "status": "SOLD",
     "createdAt": "2026-11-17T13:45:35.421Z"
   }
 ]

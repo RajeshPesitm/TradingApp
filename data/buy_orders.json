@@ -41,10 +41,10 @@
     "type": "BUY",
     "variantId": "VAR004",
     "quantity": 10,
-    "remaining": 9,
+    "remaining": 0,
     "price": 100,
     "description": "",
-    "status": "PARTIALLY_FILLED",
+    "status": "FILLED",
     "createdAt": "2026-11-17T14:58:42.443Z"
   }
 ]

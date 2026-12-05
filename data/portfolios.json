@@ -2,9 +2,9 @@
   {
     "participantId": "usr_4037ca3093e0",
     "variantId": "VAR001",
-    "quantity": 106,
+    "quantity": 125,
     "reserved": 0,
-    "averagePrice": 90.24
+    "averagePrice": 93.24
   },
   {
     "participantId": "usr_4037ca3093e0",
@@ -16,7 +16,7 @@
   {
     "participantId": "usr_4037ca3093e0",
     "variantId": "VAR004",
-    "quantity": 49,
+    "quantity": 40,
     "reserved": 0,
     "averagePrice": 90
   },
@@ -30,7 +30,7 @@
   {
     "participantId": "usr_13e83f866c98",
     "variantId": "VAR001",
-    "quantity": 94,
+    "quantity": 75,
     "reserved": 0,
     "averagePrice": 90
   },
@@ -72,8 +72,8 @@
   {
     "participantId": "usr_13e83f866c98",
     "variantId": "VAR004",
-    "quantity": 1,
+    "quantity": 10,
     "reserved": 0,
-    "averagePrice": 105
+    "averagePrice": 109.5
   }
 ]
