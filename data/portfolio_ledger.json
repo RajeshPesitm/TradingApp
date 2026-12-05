@@ -46,5 +46,37 @@
     "change": 1,
     "reference": "txn_644acb6a8c3f",
     "createdAt": "2026-11-17T14:59:41.827Z"
+  },
+  {
+    "id": "plt_144a01558bde",
+    "participantId": "usr_4037ca3093e0",
+    "variantId": "VAR004",
+    "change": -9,
+    "reference": "txn_c724c4cc005f",
+    "createdAt": "2026-12-05T13:01:38.612Z"
+  },
+  {
+    "id": "plt_51b830a36bed",
+    "participantId": "usr_13e83f866c98",
+    "variantId": "VAR004",
+    "change": 9,
+    "reference": "txn_c724c4cc005f",
+    "createdAt": "2026-12-05T13:01:38.612Z"
+  },
+  {
+    "id": "plt_3b60e26d6b22",
+    "participantId": "usr_13e83f866c98",
+    "variantId": "VAR001",
+    "change": -19,
+    "reference": "txn_208b41ccc6ae",
+    "createdAt": "2026-12-05T13:04:15.934Z"
+  },
+  {
+    "id": "plt_99ff1836561e",
+    "participantId": "usr_4037ca3093e0",
+    "variantId": "VAR001",
+    "change": 19,
+    "reference": "txn_208b41ccc6ae",
+    "createdAt": "2026-12-05T13:04:15.934Z"
   }
 ]
