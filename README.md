@@ -39,7 +39,25 @@ npm start
 
 Open [http://localhost:3000](http://localhost:3000) in Chrome and sign in with
 one of the demo accounts listed above. The server listens on port `3000` by
-default; set `PORT` to use another local port.
+default; set `PORT` to use another local port. Set `SESSION_SECRET` to a
+private, randomly generated value when running outside a local demo. Set
+`DATA_DIR` to use a separate directory for the JSON data files.
+
+## Application structure
+
+The server is split into focused CommonJS modules under `src/`:
+
+- `src/app.js` configures Express middleware and mounts the API and static UI.
+- `src/routes/` groups authentication, marketplace, orders, offers, and ledger
+  endpoints.
+- `src/services/trading.js` contains shared order, balance, reservation, and
+  trade-settlement rules.
+- `src/data/` defines the initial catalogue and JSON-file persistence.
+- `src/middleware/` contains authentication, async-route, and error handling.
+- `src/config.js` centralizes runtime configuration.
+
+`server.js` remains the application entry point. The browser assets remain in
+`public/`, and the default JSON data remains in `data/`.
 
 ## Test
 
