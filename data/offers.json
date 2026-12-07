@@ -116,5 +116,64 @@
       }
     ],
     "createdAt": "2026-11-17T14:59:27.475Z"
+  },
+  {
+    "id": "off_a630646afb73",
+    "orderId": "ord_c937462eb574",
+    "orderType": "BUY",
+    "variantId": "VAR004",
+    "fromId": "usr_4037ca3093e0",
+    "toId": "usr_13e83f866c98",
+    "quantity": 9,
+    "price": 110,
+    "status": "EXECUTED",
+    "history": [
+      {
+        "by": "usr_4037ca3093e0",
+        "quantity": 9,
+        "price": 110,
+        "action": "OFFER",
+        "at": "2026-12-05T13:00:37.312Z"
+      },
+      {
+        "by": "usr_13e83f866c98",
+        "action": "ACCEPT_AND_EXECUTE",
+        "at": "2026-12-05T13:01:38.612Z"
+      }
+    ],
+    "createdAt": "2026-12-05T13:00:37.312Z"
+  },
+  {
+    "id": "off_fe8bb42af3e3",
+    "orderId": "ord_89f4295a6aa3",
+    "orderType": "SELL",
+    "variantId": "VAR001",
+    "fromId": "usr_13e83f866c98",
+    "toId": "usr_4037ca3093e0",
+    "quantity": 19,
+    "price": 110,
+    "status": "EXECUTED",
+    "history": [
+      {
+        "by": "usr_4037ca3093e0",
+        "quantity": 19,
+        "price": 100,
+        "action": "OFFER",
+        "at": "2026-12-05T13:03:32.090Z"
+      },
+      {
+        "by": "usr_13e83f866c98",
+        "quantity": 19,
+        "price": 110,
+        "action": "COUNTER",
+        "at": "2026-12-05T13:03:54.284Z"
+      },
+      {
+        "by": "usr_4037ca3093e0",
+        "action": "ACCEPT_AND_EXECUTE",
+        "at": "2026-12-05T13:04:15.934Z"
+      }
+    ],
+    "createdAt": "2026-12-05T13:03:32.090Z"
   }
 ]

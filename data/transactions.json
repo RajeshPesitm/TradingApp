@@ -34,5 +34,29 @@
     "price": 105,
     "amount": 105,
     "createdAt": "2026-11-17T14:59:41.827Z"
+  },
+  {
+    "id": "txn_c724c4cc005f",
+    "offerId": "off_a630646afb73",
+    "orderId": "ord_c937462eb574",
+    "buyerId": "usr_13e83f866c98",
+    "sellerId": "usr_4037ca3093e0",
+    "variantId": "VAR004",
+    "quantity": 9,
+    "price": 110,
+    "amount": 990,
+    "createdAt": "2026-12-05T13:01:38.612Z"
+  },
+  {
+    "id": "txn_208b41ccc6ae",
+    "offerId": "off_fe8bb42af3e3",
+    "orderId": "ord_89f4295a6aa3",
+    "buyerId": "usr_4037ca3093e0",
+    "sellerId": "usr_13e83f866c98",
+    "variantId": "VAR001",
+    "quantity": 19,
+    "price": 110,
+    "amount": 2090,
+    "createdAt": "2026-12-05T13:04:15.934Z"
   }
 ]

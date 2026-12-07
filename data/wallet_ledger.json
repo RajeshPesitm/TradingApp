@@ -52,5 +52,41 @@
     "balance": 49590,
     "reference": "txn_644acb6a8c3f",
     "createdAt": "2026-11-17T14:59:41.827Z"
+  },
+  {
+    "id": "wlt_4f291039e62b",
+    "participantId": "usr_13e83f866c98",
+    "type": "PURCHASE",
+    "amount": -990,
+    "balance": 49465,
+    "reference": "txn_c724c4cc005f",
+    "createdAt": "2026-12-05T13:01:38.612Z"
+  },
+  {
+    "id": "wlt_1f790301e249",
+    "participantId": "usr_4037ca3093e0",
+    "type": "SALE",
+    "amount": 990,
+    "balance": 50580,
+    "reference": "txn_c724c4cc005f",
+    "createdAt": "2026-12-05T13:01:38.612Z"
+  },
+  {
+    "id": "wlt_bd5964878b89",
+    "participantId": "usr_4037ca3093e0",
+    "type": "PURCHASE",
+    "amount": -2090,
+    "balance": 48490,
+    "reference": "txn_208b41ccc6ae",
+    "createdAt": "2026-12-05T13:04:15.934Z"
+  },
+  {
+    "id": "wlt_3f53c7163c2e",
+    "participantId": "usr_13e83f866c98",
+    "type": "SALE",
+    "amount": 2090,
+    "balance": 51555,
+    "reference": "txn_208b41ccc6ae",
+    "createdAt": "2026-12-05T13:04:15.934Z"
   }
 ]

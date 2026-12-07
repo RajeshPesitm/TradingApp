@@ -94,5 +94,61 @@
     "type": "success",
     "read": false,
     "createdAt": "2026-11-17T14:59:41.827Z"
+  },
+  {
+    "id": "ntf_b7e1fd6ecca5",
+    "participantId": "usr_13e83f866c98",
+    "message": "New offer received for order ord_c937462eb574.",
+    "type": "offer",
+    "read": false,
+    "createdAt": "2026-12-05T13:00:37.312Z"
+  },
+  {
+    "id": "ntf_87930cf7b0fd",
+    "participantId": "usr_13e83f866c98",
+    "message": "Trade completed: 9 units for ₹990.",
+    "type": "success",
+    "read": false,
+    "createdAt": "2026-12-05T13:01:38.612Z"
+  },
+  {
+    "id": "ntf_9fde6daefa58",
+    "participantId": "usr_4037ca3093e0",
+    "message": "Trade completed: 9 units for ₹990.",
+    "type": "success",
+    "read": false,
+    "createdAt": "2026-12-05T13:01:38.612Z"
+  },
+  {
+    "id": "ntf_c262db7033b1",
+    "participantId": "usr_13e83f866c98",
+    "message": "New offer received for order ord_89f4295a6aa3.",
+    "type": "offer",
+    "read": false,
+    "createdAt": "2026-12-05T13:03:32.090Z"
+  },
+  {
+    "id": "ntf_2770e345dedc",
+    "participantId": "usr_4037ca3093e0",
+    "message": "You received a counteroffer.",
+    "type": "offer",
+    "read": false,
+    "createdAt": "2026-12-05T13:03:54.284Z"
+  },
+  {
+    "id": "ntf_d4a9fc160401",
+    "participantId": "usr_4037ca3093e0",
+    "message": "Trade completed: 19 units for ₹2090.",
+    "type": "success",
+    "read": false,
+    "createdAt": "2026-12-05T13:04:15.935Z"
+  },
+  {
+    "id": "ntf_89deb44fa764",
+    "participantId": "usr_13e83f866c98",
+    "message": "Trade completed: 19 units for ₹2090.",
+    "type": "success",
+    "read": false,
+    "createdAt": "2026-12-05T13:04:15.935Z"
   }
 ]
